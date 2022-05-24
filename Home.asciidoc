@@ -1,6 +1,3 @@
 Welcome to the Timer wiki!
 
-![screenshot](D:\Timer_screen\Screenshot_20220524_120413)image::D:\Timer_screen\Screenshot_20220524_121024[screenshot]
-image::D:\Timer_screen\Screenshot_20220524_121024[screenshot](screenshot)!D:\Timer_screen\Screenshot_20220524_120938)
-![screenshot](D:\Timer_screen\Screenshot_20220524_121000)
-![screenshot](D:\Timer_screen\Screenshot_20220524_121024)
+image::D:\Timer_screen\Screenshot_20220524_120413.png[screenshot]
